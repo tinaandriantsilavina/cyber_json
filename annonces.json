@@ -1,0 +1,51 @@
+[
+  {
+    "id": "maj-1.1.0",
+    "type": "MISE_A_JOUR",
+    "titre": "Nouvelle version 1.1",
+    "texte": "Plus rapide et plus simple à utiliser.",
+    "image": "maj-exemple.png",
+    "bouton": "Télécharger",
+    "lien": "https://example.com/",
+    "version": "1.1.0"
+  },
+  {
+    "id": "maj-1.2.0",
+    "type": "MISE_A_JOUR",
+    "titre": "Nouvelle version 1.2",
+    "texte": "Choisissez les couleurs de votre logiciel.",
+    "bouton": "Voir les nouveautés",
+    "lien": "https://example.com/",
+    "version": "1.2.0"
+  },
+  {
+    "id": "voeux-2027",
+    "type": "MESSAGE",
+    "titre": "Bonne année 2027 !",
+    "texte": "Merci d'utiliser Cyber Gérant."
+  },
+  {
+    "id": "info-support",
+    "type": "MESSAGE",
+    "titre": "Besoin d'aide ?",
+    "texte": "Notre équipe vous répond du lundi au samedi.",
+    "bouton": "Nous contacter",
+    "lien": "https://example.com/",
+    "debut": "2026-12-31",
+    "fin": "2027-01-31"
+  },
+  {
+    "id": "pub-image",
+    "type": "PUB",
+    "image": "pub-exemple.png",
+    "bouton": "Voir l'offre",
+    "lien": "https://example.com/"
+  },
+  {
+    "id": "pub-texte",
+    "type": "PUB",
+    "titre": "Votre publicité ici",
+    "texte": "Une offre écrite, sans image.",
+    "lien": "https://example.com/"
+  }
+]
