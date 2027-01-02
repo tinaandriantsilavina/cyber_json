@@ -25,6 +25,12 @@
     "texte": "Merci d'utiliser Cyber Gérant."
   },
   {
+    "id": "ketrika-2027",
+    "type": "MESSAGE",
+    "titre": "Tina Androa",
+    "texte": "Izahay dia manao logiciel 034 12 251 55"
+  },
+  {
     "id": "info-support",
     "type": "MESSAGE",
     "titre": "Besoin d'aide ?",
